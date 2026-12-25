@@ -1,0 +1,10 @@
+.DS_Store
+.build/
+.swiftpm/
+examples/ios/.build/
+examples/android/.gradle/
+examples/android/build/
+examples/android/.kotlin/
+*.xcresult
+__pycache__/
+.venv/
