@@ -40,13 +40,13 @@ cd examples/ios
 swift test
 
 cd ../android
-./gradlew test
+bash ./gradlew test
 ```
 
 From the repository root you can also run:
 
 ```bash
-./examples/run-examples.sh
+bash ./examples/run-examples.sh
 ```
 
 The iOS example is a Swift package with XCTest. The Android example is a Kotlin/JVM JUnit suite. They show the checks I care about. They are not full mobile apps.
