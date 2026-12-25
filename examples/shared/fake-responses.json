@@ -1,0 +1,30 @@
+{
+  "profileExpired": {
+    "method": "GET",
+    "path": "/profile",
+    "authorization": "Bearer access-expired",
+    "status": 401,
+    "body": { "error": "session_expired" }
+  },
+  "refreshAccepted": {
+    "method": "POST",
+    "path": "/session/refresh",
+    "refreshToken": "refresh-1",
+    "status": 200,
+    "body": { "accessToken": "access-2", "refreshToken": "refresh-2" }
+  },
+  "profileRenewed": {
+    "method": "GET",
+    "path": "/profile",
+    "authorization": "Bearer access-2",
+    "status": 200,
+    "body": { "id": "user-1842", "displayName": "Samira Cole" }
+  },
+  "refreshRejected": {
+    "method": "POST",
+    "path": "/session/refresh",
+    "refreshToken": "refresh-1",
+    "status": 401,
+    "body": { "error": "refresh_rejected" }
+  }
+}
