@@ -8,4 +8,4 @@ echo "== iOS / XCTest =="
 
 echo
 echo "== Android / JUnit =="
-(cd "$ROOT/android" && ./gradlew test)
+(cd "$ROOT/android" && bash ./gradlew test)

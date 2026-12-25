@@ -6,7 +6,7 @@ These are Swift package tests and Kotlin/JVM tests. I did not run them on an iOS
 
 ```bash
 cd examples/ios && swift test
-cd examples/android && ./gradlew test
+cd examples/android && bash ./gradlew test
 ```
 
 ## Latest run
